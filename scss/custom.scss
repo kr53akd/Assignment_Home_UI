@@ -1,0 +1,11 @@
+$primary: #30364F;
+$success: #4f9267;
+$secondary: #ACBAC4;
+$danger: #b63737;
+$border-radius: 1rem;
+.text-truncate {
+  max-width: 200px;
+}
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+$font-family-sans-serif: "Lato", sans-serif;
+@import "../node_modules/bootstrap/scss/bootstrap";
